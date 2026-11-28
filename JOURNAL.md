@@ -35,3 +35,73 @@ https://lapse.hackclub.com/timelapse/dHevxIcqgVNq
 
 **Total Time Spent: 3h 04m**
 
+# 17th, November, 2026
+today i soldered the 4th row of leds and tested them with different effects using my ardiuno uno and i also soldered the socket for the sapcebar 
+
+https://lapse.hackclub.com/timelapse/o9E2vceCfagJ
+
+![]()
+
+**Total Time Spent: 2h 4m**
+
+# 20th November< 2026
+Well today i wanted to solder the 3rd row of led but my good lead finished and i was stuck with a mid ass lead that doesnt flow well so i just decided to solder the last row of sockets since i dont really need to be that precise
+https://lapse.hackclub.com/timelapse/90Von90BJcPd
+
+![]()
+
+**Total Timwe Spent: 1h 30m**
+
+# 21st November, 2026
+today i decided that since i have my mcu already i should be using it for the testing of leds instead of an ardiuno...and then i ran into a problem that lowk took me like half a day to solve.....the leds wanst coming on...first i checked if the mcu was getting power at alll, which it was, then i used the ardiuno to power the leds and use the rp2350-plus(the name of the mcu) to send the signal...the leds didnt come on.....then i used the rp2350 to power the leds (vcc and gnd) and used the ardiuno to send the signal... the leds then came on...that was how i narrowed the problem down to the rp signal pin.....i then check if the pin was working at all using a multimeter and i got a reading of 3.3v which meant he pin was working....well afer all the front and back the problem was in the code....turns out that for rp2350 controllers you need to put the timings.... this was the timings i used to make it work.....TIMING = (350, 800, 700, 600)....well to bad i didnt record on laspe....well i was kinda locked in on solving that problem
+
+https://github.com/user-attachments/assets/07dd6368-1f1c-4c14-8590-12c5d0a248e8
+
+**Total Time Spent: 1h 30m**
+
+# 22nd November, 2026
+Nothing much today just partially soldered the MCU sockets on the PCB had to stpp because of power issues
+
+https://lapse.hackclub.com/timelapse/psFyT5VsPT8J
+
+![]()
+
+**Total Time Spent: 20m**
+
+# 24th November, 2026
+today was lockin day....i finished soldering the mcu sockets and then all the remaining leds and sockets... i also did the first row of diodes...and i mounted the mcu on the socket
+
+
+https://github.com/user-attachments/assets/feeb3adb-cfdb-473e-980a-7b4917b2561c
+
+
+https://lapse.hackclub.com/timelapse/8mSWkL68XBYz
+
+![]()
+
+**Total Time Spent: 4h 30m**
+
+# 26th November 2026
+today i finished soldering all the diodes and mounted alll the swiches and keycsps (dont mind the power issues)....lowk finding keycaps from a bag full of them is tiring i took like 30 mins just to fing the correct keycaps from the pile
+
+https://lapse.hackclub.com/timelapse/2J4sxTuj7sK-
+
+
+https://github.com/user-attachments/assets/0afee3bc-b611-4e0b-b8dd-937c50e18289
+
+
+![]()
+
+**Total time Spent: 3h**
+
+# 28th November 2026
+i uploaded the firmware and led added new effects 
+
+
+https://github.com/user-attachments/assets/4fdf4b79-1ae1-4cc7-bed3-c96c057c7f56
+
+
+
+https://github.com/user-attachments/assets/8a523e7b-f2ed-47e4-9c86-c5a7cab59e5e
+
+
