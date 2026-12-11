@@ -44,7 +44,7 @@ https://lapse.hackclub.com/timelapse/o9E2vceCfagJ
 
 **Total Time Spent: 2h 4m**
 
-# 20th November< 2026
+# 20th November, 2026
 Well today i wanted to solder the 3rd row of led but my good lead finished and i was stuck with a mid ass lead that doesnt flow well so i just decided to solder the last row of sockets since i dont really need to be that precise
 https://lapse.hackclub.com/timelapse/90Von90BJcPd
 
@@ -104,6 +104,8 @@ i uploaded the firmware and led added new effects using kmk through circuit pyth
 https://github.com/user-attachments/assets/4fdf4b79-1ae1-4cc7-bed3-c96c057c7f56
 
 https://github.com/user-attachments/assets/8a523e7b-f2ed-47e4-9c86-c5a7cab59e5e
+
+**Total Time Spent: 5m**
 
 # 4th December, 2026
 Ive finished printing the plate and joined them (i splitted it cuz it was too big for the printer)...ive assembled it to the keyboard and everything seems to be working well...as for the base....i dont think ill print it anytime soon (God i nned my own printer 😭🙏)...so i guess im gonna submit like this....i hope you dont mind...
