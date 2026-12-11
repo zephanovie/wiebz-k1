@@ -61,3 +61,9 @@ it uses a raspberry pi pico as the MCU, the switches would be hot swappable. it 
 #### Full Case
 ![](./Images/C-new-case-front.png)
 
+
+
+# Demo Video
+
+https://github.com/user-attachments/assets/4ccb4028-afee-46fd-a6cf-11e637986930
+
