@@ -50,7 +50,7 @@ https://lapse.hackclub.com/timelapse/90Von90BJcPd
 
 ![](Images/Build/last-row-of-sockets.png)
 
-**Total Timwe Spent: 1h 30m**
+**Total Time Spent: 1h 30m**
 
 # 21st November, 2026
 today i decided that since i have my mcu already i should be using it for the testing of leds instead of an ardiuno...and then i ran into a problem that lowk took me like half a day to solve.....the leds wanst coming on...first i checked if the mcu was getting power at alll, which it was, then i used the ardiuno to power the leds and use the rp2350-plus(the name of the mcu) to send the signal...the leds didnt come on.....then i used the rp2350 to power the leds (vcc and gnd) and used the ardiuno to send the signal... the leds then came on...that was how i narrowed the problem down to the rp signal pin.....i then check if the pin was working at all using a multimeter and i got a reading of 3.3v which meant he pin was working....well afer all the front and back the problem was in the code....turns out that for rp2350 controllers you need to put the timings.... this was the timings i used to make it work.....TIMING = (350, 800, 700, 600)....well to bad i didnt record on laspe....well i was kinda locked in on solving that problem
